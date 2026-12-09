@@ -1,0 +1,7 @@
+requests
+pandas
+python-dotenv
+tqdm
+lxml
+google-cloud-bigquery
+pyarrow
